@@ -1,0 +1,173 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#fffaf7;
+  color:#333;
+}
+
+.hero{
+  height:100vh;
+  background:url('img/bg.jpg') center/cover;
+  position:relative;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+}
+
+.overlay{
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.5);
+}
+
+.hero-content{
+  position:relative;
+  z-index:2;
+}
+
+.hero h1{
+  font-size:60px;
+  margin:10px 0;
+}
+
+.hero h3{
+  font-size:25px;
+}
+
+.hero p{
+  margin-bottom:20px;
+}
+
+#openBtn{
+  padding:15px 35px;
+  border:none;
+  background:#d4a373;
+  color:white;
+  border-radius:30px;
+  cursor:pointer;
+  font-size:18px;
+  transition:0.3s;
+}
+
+#openBtn:hover{
+  transform:scale(1.1);
+}
+
+section{
+  padding:80px 20px;
+  text-align:center;
+}
+
+.couple img{
+  width:220px;
+  height:220px;
+  border-radius:50%;
+  object-fit:cover;
+  margin-bottom:20px;
+}
+
+.timer{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  margin-top:30px;
+  flex-wrap:wrap;
+}
+
+.timer div{
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  width:100px;
+}
+
+.timer span{
+  font-size:35px;
+  font-weight:bold;
+}
+
+.event .card{
+  background:white;
+  margin:20px auto;
+  padding:30px;
+  max-width:400px;
+  border-radius:20px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.maps-btn{
+  margin-top:20px;
+  padding:15px 30px;
+  border:none;
+  background:#b08968;
+  color:white;
+  border-radius:30px;
+  cursor:pointer;
+}
+
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+  margin-top:30px;
+}
+
+.gallery-grid img{
+  width:100%;
+  border-radius:20px;
+  transition:0.4s;
+}
+
+.gallery-grid img:hover{
+  transform:scale(1.05);
+}
+
+.rsvp form{
+  max-width:500px;
+  margin:auto;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.rsvp input,
+.rsvp select,
+.rsvp textarea{
+  padding:15px;
+  border-radius:10px;
+  border:1px solid #ccc;
+}
+
+.rsvp button{
+  padding:15px;
+  border:none;
+  background:#d4a373;
+  color:white;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+#result{
+  margin-top:20px;
+}
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:40px;
+  }
+
+  .timer{
+    gap:10px;
+  }
+
+}

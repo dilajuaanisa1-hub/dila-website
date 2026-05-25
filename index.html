@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Invitation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Musik -->
+<audio id="music" autoplay loop>
+  <source src="file:///storage/emulated/0/Android/data/com.teejay.trebedit/files/TrebEdit user files/undangan/Lagu Pernikahan Kita_spotdown.org.mp3" type="audio/mp3">
+</audio>
+
+<!-- Hero Section -->
+<header class="hero">
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h3>The Wedding Of</h3>
+    <h1>Raka & Putri</h1>
+    <p>12 Desember 2026</p>
+
+    <button id="openBtn">Buka Undangan</button>
+  </div>
+</header>
+
+<!-- Konten -->
+<section id="content">
+
+  <!-- Couple -->
+  <section class="couple">
+    <img src="img/couple.jpg" alt="">
+    <h2>Raka & Putri</h2>
+    <p>
+  
+  <!-- Countdown -->
+  <section class="countdown">
+    <h2>Menuju Hari Bahagia</h2>
+
+    <div class="timer">
+      <div>
+        <span id="days">0</span>
+        <small>Hari</small>
+      </div>
+
+      <div>
+        <span id="hours">0</span>
+        <small>Jam</small>
+      </div>
+
+      <div>
+        <span id="minutes">0</span>
+        <small>Menit</small>
+      </div>
+
+      <div>
+        <span id="seconds">0</span>
+        <small>Detik</small>
+      </div>
+    </div>
+  </section>
+  
+  <h3>The Wedding Of</h3>
+
+<h1>Raka & Putri</h1>
+
+<p class="quote">
+“Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan
+untukmu pasangan hidup dari jenismu sendiri supaya kamu merasa tenteram di sampingnya,
+dan dijadikan-Nya di antara kamu rasa kasih dan sayang.”
+</p>
+
+<p class="ayat">(QS. Ar-Rum : 21)</p>
+
+<p class="desc">
+Dengan penuh rasa syukur dan bahagia,
+kami mengundang Bapak/Ibu/Saudara/i
+untuk hadir dalam acara pernikahan kami.
+</p>
+
+  <!-- Acara -->
+  <section class="event">
+    <h2>Detail Acara</h2>
+
+    <div class="card">
+      <h3>Akad Nikah</h3>
+      <p>Minggu, 12 Desember 2026</p>
+      <p>08.00 WIB</p>
+    </div>
+
+    <div class="card">
+      <h3>Resepsi</h3>
+      <p>Minggu, 12 Desember 2026</p>
+      <p>11.00 WIB - Selesai</p>
+    </div>
+
+<p>
+Merupakan suatu kehormatan dan kebahagiaan bagi kami
+apabila Bapak/Ibu/Saudara/i berkenan hadir
+serta memberikan doa restu.
+</p>
+
+    <a href="https://maps.google.com" target="_blank">
+      <button class="maps-btn">Buka Maps</button>
+    </a>
+  </section>
+
+  <!-- Galeri -->
+  <section class="gallery">
+    <h2>Galeri</h2>
+
+    <div class="gallery-grid">
+      <img src="img/gallery1.jpg">
+      <img src="img/gallery2.jpg">
+      <img src="img/gallery3.jpg">
+      <img src="img/gallery4.jpg">
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section class="rsvp">
+    <h2>Daftar Kehadiran</h2>
+
+    <form id="rsvpForm">
+      <input type="text" id="name" placeholder="Nama Anda" required>
+
+      <select id="attendance">
+        <option>Hadir</option>
+        <option>Tidak Hadir</option>
+      </select>
+
+      <textarea id="message" placeholder="Ucapan"></textarea>
+
+      <button type="submit">Kirim</button>
+    </form>
+
+    <div id="result"></div>
+  </section>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+<div class="closing">
+  <p>
+    Atas kehadiran dan doa restunya,
+    kami ucapkan terima kasih.
+  </p>
+
+  <h2>Raka & Putri</h2>
+</div>
